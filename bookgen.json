@@ -4,7 +4,7 @@
   "ScriptsDirectory": "",
   "HostName": "http://localhost:8080/",
   "Index": "Intro.md",
-  "Version": 1005,
+  "Version": 1006,
   "LinksOutSideOfHostOpenNewTab": true,
   "InlineImageSizeLimit": 51200,
   "Metadata": {
