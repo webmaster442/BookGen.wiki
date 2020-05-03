@@ -1,8 +1,24 @@
 # BookGen manual
 
+## Intro
 * [Intro](Intro.md)
 * [Workflow & Markdown](Workflow.md)
-* [Command Line usage](Commandline.md)
+
+## Command line subcommands
+* [Command line intro](CommandLine/General.md)
+* [ConfigHelp](CommandLine/ConfigHelp.md)
+* [Settings](CommandLine/Settings.md)
+* [Init](CommandLine/Init.md)
+* [Build](CommandLine/Build.md)
+* [Editor](CommandLine/Editor.md)
+* [Gui](CommandLine/Gui.md)
+* [Md2Html](CommandLine/Md2Html.md)
+* [Serve](CommandLine/Serve.md)
+* [Update](CommandLine/Update.md)
+* [Version](CommandLine/Version.md)
+* [AssemblyDocument](CommandLine/AssemblyDocument.md)
+
+## Advanced topics
 * [Configuration properties for current version](Config.md)
 * [Template tags](Template.md)
 * [Scripting API](Scripting.md)
