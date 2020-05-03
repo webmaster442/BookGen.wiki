@@ -4,9 +4,8 @@
   "ScriptsDirectory": "",
   "HostName": "http://localhost:8080/",
   "Index": "Intro.md",
-  "Version": 1006,
+  "Version": 1007,
   "LinksOutSideOfHostOpenNewTab": true,
-  "InlineImageSizeLimit": 51200,
   "Metadata": {
     "Author": "Ruzsinszki Gabor",
     "CoverImage": "",
@@ -37,6 +36,14 @@
     },
     "TemplateOptions": {
       "CookieDisplayBannerEnabled": "true"
+    },
+    "ImageOptions": {
+      "RecodeJpegToWebp": false,
+      "EnableResize": true,
+      "MaxWidth": 1080,
+      "MaxHeight": 1080,
+      "InlineImageSizeLimit": 0,
+      "WebPQuality": 95
     }
   },
   "TargetPrint": {
@@ -64,6 +71,14 @@
     },
     "TemplateOptions": {
       "CookieDisplayBannerEnabled": "true"
+    },
+    "ImageOptions": {
+      "RecodeJpegToWebp": false,
+      "EnableResize": true,
+      "MaxWidth": 1080,
+      "MaxHeight": 1080,
+      "InlineImageSizeLimit": 0,
+      "WebPQuality": 95
     }
   },
   "TargetEpub": {
@@ -91,6 +106,14 @@
     },
     "TemplateOptions": {
       "CookieDisplayBannerEnabled": "true"
+    },
+    "ImageOptions": {
+      "RecodeJpegToWebp": false,
+      "EnableResize": true,
+      "MaxWidth": 1080,
+      "MaxHeight": 1080,
+      "InlineImageSizeLimit": 0,
+      "WebPQuality": 95
     }
   },
   "TargetWordpress": {
@@ -124,6 +147,14 @@
       "WordpressAuthorEmail": "john.doe@provider.com",
       "WordpressAuthorLogin": "wploginuser",
       "WordpressAuthorId": "1"
+    },
+    "ImageOptions": {
+      "RecodeJpegToWebp": false,
+      "EnableResize": true,
+      "MaxWidth": 1080,
+      "MaxHeight": 1080,
+      "InlineImageSizeLimit": 0,
+      "WebPQuality": 95
     }
   },
   "Translations": {

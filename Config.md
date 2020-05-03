@@ -26,7 +26,7 @@
    Index or first page.
 
 **Version**
-   Type: Int32
+   Type: `Int32`
    Can be left unchanged: no
    Config file version. !DO NOT CHANGE!
 
@@ -110,52 +110,52 @@
 **Heading1**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <H1>
+   css classes for: `<H1>`
 
 **Heading2**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <H2>
+   css classes for: `<H2>`
 
 **Heading3**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <H3>
+   css classes for: `<H3>`
 
 **Image**
    Type: String
    Can be left unchanged: yes
-   css classes for: <IMG>
+   css classes for: `<IMG>`
 
 **Table**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <TABLE>
+   css classes for: `<TABLE>`
 
 **Blockquote**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <BLOCKQUOTE>
+   css classes for: `<BLOCKQUOTE>`
 
 **Figure**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <FIGURE>
+   css classes for: `<FIGURE>`
 
 **FigureCaption**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <FIGCAPTION>
+   css classes for: `<FIGCAPTION>`
 
 **Link**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <A>
+   css classes for: `<A>`
 
 **OrderedList**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <OL>
+   css classes for: `<OL>`
 
 **UnorederedList**
    Type: String
@@ -165,7 +165,7 @@
 **ListItem**
    Type: `String`
    Can be left unchanged: yes
-   css classes for: <LI>
+   css classes for: `<LI>`
 
 
 ## Properties of type: ImageOptions
@@ -184,17 +184,12 @@
 **MaxWidth**
    Type: `Int32`
    Can be left unchanged: yes
-   Maximal output image width when resize enabled
+   Maximal output image width when resize enabled. Specifies also the SVG max Widh
 
 **MaxHeight**
    Type: `Int32`
    Can be left unchanged: yes
-   Maximal output image height when resize enabled
-
-**RenderSvgToPng**
-   Type: `Boolean`
-   Can be left unchanged: yes
-   If set to true, then SVG files will be converted to PNG. Render size is set by the MaxWidth and MaxHeight property
+   Maximal output image height when resize enabled. Specifies also the SVG max Height
 
 **InlineImageSizeLimit**
    Type: `Int64`
