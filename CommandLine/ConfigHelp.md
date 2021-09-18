@@ -1,7 +1,10 @@
 ﻿Prints the currently available config options
 -------------------------------------------------------------------------------
 
+```
     BookGen ConfigHelp
+```
 
-    Arguments:
+## Arguments:
+
     No arguments are required
