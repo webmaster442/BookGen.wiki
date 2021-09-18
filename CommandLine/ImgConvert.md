@@ -1,13 +1,17 @@
 ﻿Converts images from a format to an other format
 -------------------------------------------------------------------------------
 
+```
     BookGen ImgConvert -i [input] -o [output] 
                       {-f [format]} {-q [quality]} {-w [width]} {-h [height]}
     BookGen ImgConvert --input [input] --output [output]
                         {--format [format]} {--quality [quality]} 
                         {--width [width]} {--hegiht [height]}
+```
 
-    Arguments:
+## Arguments:
+
+```
     -i, --input:
         Input file or Directory.
     -o, --output:
@@ -21,5 +25,6 @@
         Optional argument. Specifies output file max width in pixels.
     -h, --height
         Optional argument. Specifies output file max height in pixels.
+```
 
 Supported formats: jpg, jpeg, png, webp, gif

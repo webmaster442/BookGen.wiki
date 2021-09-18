@@ -1,15 +1,26 @@
 ### Subcommands
 
-* [AssemblyDocument](CommandLine/AssemblyDocument)
-* [Build](CommandLine/Build)
-* [Chapters](CommandLine/Chapters)
-* [ConfigHelp](CommandLine/ConfigHelp)
-* [Edit](CommandLine/Edit)
+* [Intro to usage](Intro)
+* [AssemblyDocument](AssemblyDocument)
+* [Build](Build)
+* [Chapters](Chapters)
+* [ConfigHelp](ConfigHelp)
+* [Edit](Edit)
+* [Gui](Gui)
+* [ImgConvert](ImgConvert)
+* [Init](Init)
+* [InstallPSAutocomplete](InstallPSAutocomplete)
+* [Md2Html](Md2Html)
+* [Pagegen](Pagegen)
+* [Preview](Preview)
+* [Serve](Serve)
+* [Settings](Settings)
+* [Stat](Stat)
+* [Version](Version)
 
 
 ### API
 * [Scripting](Scripting)
-* [API Document](ScriptApi/BookGen)
 
 ### Other docs
 

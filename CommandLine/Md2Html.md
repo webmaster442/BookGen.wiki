@@ -1,10 +1,14 @@
 ﻿Renders a single markdown file to an HTML file
 -------------------------------------------------------------------------------
 
+```
     BookGen Md2HTML -i [input.md] -o [output.html] {-c [cssfile.css]}
     BookGen Md2HTML --input [input.md] --output [output.html] {--css [cssfile.css]}
+```
 
-    Arguments:
+## Arguments:
+
+```
     -i, --input: 
         Input markdown file path
 
@@ -20,3 +24,4 @@
     -r, --raw
         Optional argument. Disables full html generation, only outputs
         the html produced by the markdown formatting.
+```
