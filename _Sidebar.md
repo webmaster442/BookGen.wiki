@@ -1,10 +1,10 @@
 ### Subcommands
 
-* [AssemblyDocument](AssemblyDocument.md)
-* [Build](Build.md)
-* [Chapters](Chapters.md)
-* [ConfigHelp](ConfigHelp.md)
-* [Edit](Edit.md)
+* [AssemblyDocument](CommandLine/AssemblyDocument)
+* [Build](CommandLine/Build)
+* [Chapters](CommandLine/Chapters)
+* [ConfigHelp](CommandLine/ConfigHelp)
+* [Edit](CommandLine/Edit)
 
 
 ### API
@@ -13,7 +13,7 @@
 
 ### Other docs
 
-* [Configuration](Config.md)
-* [Templating](Template.md)
-* [Workflow](Workflow.md)
+* [Configuration](Config)
+* [Templating](Template)
+* [Workflow](Workflow)
 
