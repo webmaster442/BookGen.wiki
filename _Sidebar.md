@@ -8,8 +8,8 @@
 
 
 ### API
-* [Scripting](Scripting.md)
-* [API Document](ScriptApi/BookGen.Api.md)
+* [Scripting](Scripting)
+* [API Document](ScriptApi/BookGen)
 
 ### Other docs
 
