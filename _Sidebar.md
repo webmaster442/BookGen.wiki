@@ -21,6 +21,7 @@
 
 ### API
 * [Scripting](Scripting)
+* [API documentation](API)
 
 ### Other docs
 
