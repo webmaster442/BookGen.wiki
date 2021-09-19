@@ -16,6 +16,7 @@
 * [Serve](Serve)
 * [Settings](Settings)
 * [Stat](Stat)
+* [StockSearch](StockSearch)
 * [Version](Version)
 
 
