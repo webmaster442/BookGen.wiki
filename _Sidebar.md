@@ -1,24 +1,8 @@
-### Subcommands
+### Documents
 
-* [Intro to usage](Intro)
-* [AssemblyDocument](AssemblyDocument)
-* [Build](Build)
-* [Chapters](Chapters)
-* [ConfigHelp](ConfigHelp)
-* [Edit](Edit)
-* [Gui](Gui)
-* [ImgConvert](ImgConvert)
-* [Init](Init)
-* [InstallPSAutocomplete](InstallPSAutocomplete)
-* [Md2Html](Md2Html)
-* [Pagegen](Pagegen)
-* [Preview](Preview)
-* [Serve](Serve)
-* [Settings](Settings)
-* [Stat](Stat)
-* [StockSearch](StockSearch)
-* [Version](Version)
-
+* [Getting started](https://github.com/webmaster442/BookGen/blob/master/getting-started.md)
+* [Change log](https://github.com/webmaster442/BookGen/blob/master/Changelog.md)
+* [Commands](https://github.com/webmaster442/BookGen/blob/master/commands.md)
 
 ### API
 * [Scripting](Scripting)
