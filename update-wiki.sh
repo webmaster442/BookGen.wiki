@@ -5,5 +5,5 @@ xmldoc2md \
 	--platform gitlab-wiki \
 	--back-button \
 	--front-matter none \
-	--index-page-name Home.md \
+	--index-page-name Home \
 	../BookGen/bin/Debug/BookGen.Api.dll
