@@ -12,7 +12,7 @@ Represents a source of assets that can be used by the Bookgen application.
 public interface IAssetSource
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Properties
 

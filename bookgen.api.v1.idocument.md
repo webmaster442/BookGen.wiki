@@ -12,7 +12,7 @@ Represents a document in the book
 public interface IDocument
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Properties
 

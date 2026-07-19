@@ -12,7 +12,7 @@ Represents a file system abstraction for reading and writing files.
 public interface IFileSystem
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Methods
 

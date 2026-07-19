@@ -12,12 +12,12 @@ A builder class for generating HTML content in a fluent manner.
 public sealed class HtmlBuilder
 ```
 
-Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md), [NullableAttribute](./system.runtime.compilerservices.nullableattribute.md)
+Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [HtmlBuilder](bookgen.api.htmlbuilder)<br>
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](system.runtime.compilerservices.nullableattribute)
 
 **Remarks:**
 
-Initializes a new instance of the [HtmlBuilder](./bookgen.api.htmlbuilder.md) class with the specified initial capacity.
+Initializes a new instance of the [HtmlBuilder](bookgen.api.htmlbuilder) class with the specified initial capacity.
 
 ## Properties
 
@@ -62,13 +62,13 @@ The initial capacity of the underlying [StringBuilder](https://learn.microsoft.c
 
 **Remarks:**
 
-Initializes a new instance of the [HtmlBuilder](./bookgen.api.htmlbuilder.md) class with the specified initial capacity.
+Initializes a new instance of the [HtmlBuilder](bookgen.api.htmlbuilder) class with the specified initial capacity.
 
 ## Methods
 
 ### **Create(Int32)**
 
-Creates a new instance of [HtmlBuilder](./bookgen.api.htmlbuilder.md) with the specified initial capacity.
+Creates a new instance of [HtmlBuilder](bookgen.api.htmlbuilder) with the specified initial capacity.
 
 ```csharp
 public static HtmlBuilder Create(int size = 4096)
@@ -81,8 +81,8 @@ The initial capacity of the underlying [StringBuilder](https://learn.microsoft.c
 
 #### Returns
 
-[HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-A new instance of [HtmlBuilder](./bookgen.api.htmlbuilder.md).
+[HtmlBuilder](bookgen.api.htmlbuilder)<br>
+A new instance of [HtmlBuilder](bookgen.api.htmlbuilder).
 
 ### **Element(String, Action&lt;HtmlBuilder&gt;)**
 
@@ -102,8 +102,8 @@ An optional action to generate the content of the element.
 
 #### Returns
 
-[HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-The current [HtmlBuilder](./bookgen.api.htmlbuilder.md) instance.
+[HtmlBuilder](bookgen.api.htmlbuilder)<br>
+The current [HtmlBuilder](bookgen.api.htmlbuilder) instance.
 
 ### **Element(String, Action&lt;TagBuilder&gt;, Action&lt;HtmlBuilder&gt;)**
 
@@ -126,8 +126,8 @@ An optional action to generate the content of the element.
 
 #### Returns
 
-[HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-The current [HtmlBuilder](./bookgen.api.htmlbuilder.md) instance.
+[HtmlBuilder](bookgen.api.htmlbuilder)<br>
+The current [HtmlBuilder](bookgen.api.htmlbuilder) instance.
 
 ### **CloseOpenTag()**
 
@@ -139,8 +139,8 @@ public HtmlBuilder CloseOpenTag()
 
 #### Returns
 
-[HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-The current [HtmlBuilder](./bookgen.api.htmlbuilder.md) instance.
+[HtmlBuilder](bookgen.api.htmlbuilder)<br>
+The current [HtmlBuilder](bookgen.api.htmlbuilder) instance.
 
 #### Exceptions
 
@@ -162,8 +162,8 @@ The text content to append.
 
 #### Returns
 
-[HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-The current [HtmlBuilder](./bookgen.api.htmlbuilder.md) instance.
+[HtmlBuilder](bookgen.api.htmlbuilder)<br>
+The current [HtmlBuilder](bookgen.api.htmlbuilder) instance.
 
 ### **Raw(String)**
 
@@ -180,8 +180,8 @@ The raw HTML content to append.
 
 #### Returns
 
-[HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-The current [HtmlBuilder](./bookgen.api.htmlbuilder.md) instance.
+[HtmlBuilder](bookgen.api.htmlbuilder)<br>
+The current [HtmlBuilder](bookgen.api.htmlbuilder) instance.
 
 ### **SelfClosing(String, Action&lt;TagBuilder&gt;)**
 
@@ -201,8 +201,8 @@ An optional action to configure the attributes of the tag.
 
 #### Returns
 
-[HtmlBuilder](./bookgen.api.htmlbuilder.md)<br>
-The current [HtmlBuilder](./bookgen.api.htmlbuilder.md) instance.
+[HtmlBuilder](bookgen.api.htmlbuilder)<br>
+The current [HtmlBuilder](bookgen.api.htmlbuilder) instance.
 
 ### **ToString()**
 

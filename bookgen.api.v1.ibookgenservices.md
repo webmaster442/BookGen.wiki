@@ -12,7 +12,7 @@ Represents services offered by the Bookgen application.
 public interface IBookgenServices
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Properties
 
@@ -26,7 +26,7 @@ IFileSystem OutputFolder { get; }
 
 #### Property Value
 
-[IFileSystem](./bookgen.api.v1.ifilesystem.md)<br>
+[IFileSystem](bookgen.api.v1.ifilesystem)<br>
 
 ### **AssetSource**
 
@@ -38,7 +38,7 @@ IAssetSource AssetSource { get; }
 
 #### Property Value
 
-[IAssetSource](./bookgen.api.v1.iassetsource.md)<br>
+[IAssetSource](bookgen.api.v1.iassetsource)<br>
 
 ### **Logger**
 
@@ -50,7 +50,7 @@ IPluginLogger Logger { get; }
 
 #### Property Value
 
-[IPluginLogger](./bookgen.api.v1.ipluginlogger.md)<br>
+[IPluginLogger](bookgen.api.v1.ipluginlogger)<br>
 
 ### **DynamicDocumentation**
 
@@ -62,7 +62,7 @@ IDynamicDocumentation DynamicDocumentation { get; }
 
 #### Property Value
 
-[IDynamicDocumentation](./bookgen.api.v1.idynamicdocumentation.md)<br>
+[IDynamicDocumentation](bookgen.api.v1.idynamicdocumentation)<br>
 
 ## Methods
 
@@ -76,12 +76,12 @@ IRenderer CreateRenderer(RendererOptions rendererOptions)
 
 #### Parameters
 
-`rendererOptions` [RendererOptions](./bookgen.api.v1.rendereroptions.md)<br>
+`rendererOptions` [RendererOptions](bookgen.api.v1.rendereroptions)<br>
 The options to configure the renderer.
 
 #### Returns
 
-[IRenderer](./bookgen.api.v1.irenderer.md)<br>
+[IRenderer](bookgen.api.v1.irenderer)<br>
 A renderer instance configured with the specified options.
 
 ---

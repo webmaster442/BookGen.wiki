@@ -12,7 +12,7 @@ Represents a book with an index and chapters
 public interface IBook
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Properties
 
@@ -26,7 +26,7 @@ IDocument Index { get; }
 
 #### Property Value
 
-[IDocument](./bookgen.api.v1.idocument.md)<br>
+[IDocument](bookgen.api.v1.idocument)<br>
 
 ### **Chapters**
 

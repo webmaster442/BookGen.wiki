@@ -12,7 +12,7 @@ Represents a logger that can be used to log messages with different severity lev
 public interface IPluginLogger
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Methods
 

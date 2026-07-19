@@ -12,8 +12,8 @@ A builder class for constructing HTML tags with attributes in a fluent manner.
 internal sealed class TagBuilder
 ```
 
-Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md)<br>
-Attributes [NullableAttribute](./system.runtime.compilerservices.nullableattribute.md)
+Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [TagBuilder](bookgen.api.htmlbuilder.tagbuilder)<br>
+Attributes [NullableAttribute](system.runtime.compilerservices.nullableattribute)
 
 ## Properties
 
@@ -49,8 +49,8 @@ The value of the attribute.
 
 #### Returns
 
-[TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md)<br>
-The current [TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md) instance.
+[TagBuilder](bookgen.api.htmlbuilder.tagbuilder)<br>
+The current [TagBuilder](bookgen.api.htmlbuilder.tagbuilder) instance.
 
 ### **Class(String)**
 
@@ -67,8 +67,8 @@ The value of the class attribute.
 
 #### Returns
 
-[TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md)<br>
-The current [TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md) instance.
+[TagBuilder](bookgen.api.htmlbuilder.tagbuilder)<br>
+The current [TagBuilder](bookgen.api.htmlbuilder.tagbuilder) instance.
 
 ### **Id(String)**
 
@@ -85,8 +85,8 @@ The value of the id attribute.
 
 #### Returns
 
-[TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md)<br>
-The current [TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md) instance.
+[TagBuilder](bookgen.api.htmlbuilder.tagbuilder)<br>
+The current [TagBuilder](bookgen.api.htmlbuilder.tagbuilder) instance.
 
 ### **Style(String)**
 
@@ -103,8 +103,8 @@ The value of the style attribute.
 
 #### Returns
 
-[TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md)<br>
-The current [TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md) instance.
+[TagBuilder](bookgen.api.htmlbuilder.tagbuilder)<br>
+The current [TagBuilder](bookgen.api.htmlbuilder.tagbuilder) instance.
 
 ### **Data(String, String)**
 
@@ -124,8 +124,8 @@ The value of the data attribute.
 
 #### Returns
 
-[TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md)<br>
-The current [TagBuilder](./bookgen.api.htmlbuilder.tagbuilder.md) instance.
+[TagBuilder](bookgen.api.htmlbuilder.tagbuilder)<br>
+The current [TagBuilder](bookgen.api.htmlbuilder.tagbuilder) instance.
 
 ---
 

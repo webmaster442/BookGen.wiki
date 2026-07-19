@@ -12,7 +12,7 @@ Represents accessor for dynamically generated documentation, such as commands an
 public interface IDynamicDocumentation
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Methods
 

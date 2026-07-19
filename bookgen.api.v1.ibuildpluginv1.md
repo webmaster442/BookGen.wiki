@@ -14,7 +14,7 @@ Represents a plugin that can be used during the build process of a book.
 public interface IBuildPluginV1
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Methods
 
@@ -28,10 +28,10 @@ Task<bool> Build(IBook book, IBookgenServices bookgenServices, CancellationToken
 
 #### Parameters
 
-`book` [IBook](./bookgen.api.v1.ibook.md)<br>
+`book` [IBook](bookgen.api.v1.ibook)<br>
 The book to build.
 
-`bookgenServices` [IBookgenServices](./bookgen.api.v1.ibookgenservices.md)<br>
+`bookgenServices` [IBookgenServices](bookgen.api.v1.ibookgenservices)<br>
 The services offered by the Bookgen application.
 
 `cancellationToken` [CancellationToken](https://learn.microsoft.com/en-us/dotnet/api/system.threading.cancellationtoken)<br>

@@ -12,8 +12,8 @@ Represents the tags used for rendering HTML content.
 public sealed class RenderTags
 ```
 
-Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [RenderTags](./bookgen.api.v1.rendertags.md)<br>
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md), [NullableAttribute](./system.runtime.compilerservices.nullableattribute.md)
+Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [RenderTags](bookgen.api.v1.rendertags)<br>
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](system.runtime.compilerservices.nullableattribute)
 
 ## Properties
 

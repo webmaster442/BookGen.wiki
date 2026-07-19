@@ -13,7 +13,7 @@ public interface IRenderer : System.IDisposable
 ```
 
 Implements [IDisposable](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable)<br>
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Methods
 
@@ -48,7 +48,7 @@ Task<string> RenderMarkdownToHtml(string pageTemplate, IDocument document)
 `pageTemplate` [String](https://learn.microsoft.com/en-us/dotnet/api/system.string)<br>
 The page template to use for rendering.
 
-`document` [IDocument](./bookgen.api.v1.idocument.md)<br>
+`document` [IDocument](bookgen.api.v1.idocument)<br>
 The document containing the Markdown content.
 
 #### Returns
@@ -90,7 +90,7 @@ string RenderMarkdownToHtml(string pageTemplate, RenderTags tags)
 `pageTemplate` [String](https://learn.microsoft.com/en-us/dotnet/api/system.string)<br>
 The page template to use for rendering.
 
-`tags` [RenderTags](./bookgen.api.v1.rendertags.md)<br>
+`tags` [RenderTags](bookgen.api.v1.rendertags)<br>
 The tags containing the content and metadata for rendering.
 
 #### Returns

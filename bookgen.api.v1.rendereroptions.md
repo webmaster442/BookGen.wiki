@@ -12,8 +12,8 @@ Represents options for configuring the renderer used in the book generation proc
 public sealed class RendererOptions
 ```
 
-Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [RendererOptions](./bookgen.api.v1.rendereroptions.md)<br>
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md), [NullableAttribute](./system.runtime.compilerservices.nullableattribute.md)
+Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [RendererOptions](bookgen.api.v1.rendereroptions)<br>
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](system.runtime.compilerservices.nullableattribute)
 
 ## Properties
 
@@ -90,7 +90,7 @@ public ImageOption SvgRecode { get; set; }
 
 #### Property Value
 
-[ImageOption](./bookgen.api.v1.rendereroptions.imageoption.md)<br>
+[ImageOption](bookgen.api.v1.rendereroptions.imageoption)<br>
 
 ### **ImageRecode**
 
@@ -102,7 +102,7 @@ public ImageOption ImageRecode { get; set; }
 
 #### Property Value
 
-[ImageOption](./bookgen.api.v1.rendereroptions.imageoption.md)<br>
+[ImageOption](bookgen.api.v1.rendereroptions.imageoption)<br>
 
 ### **CssClasses**
 
@@ -114,7 +114,7 @@ public CssClasses CssClasses { get; set; }
 
 #### Property Value
 
-[CssClasses](./bookgen.api.v1.cssclasses.md)<br>
+[CssClasses](bookgen.api.v1.cssclasses)<br>
 
 ## Constructors
 

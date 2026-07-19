@@ -12,7 +12,7 @@ Document front matter metadata
 public interface IDocumentFrontMatter
 ```
 
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md)
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute)
 
 ## Properties
 

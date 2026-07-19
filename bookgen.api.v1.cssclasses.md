@@ -12,8 +12,8 @@ Represents CSS classes that can be applied to various HTML elements during rende
 public sealed class CssClasses
 ```
 
-Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [CssClasses](./bookgen.api.v1.cssclasses.md)<br>
-Attributes [NullableContextAttribute](./system.runtime.compilerservices.nullablecontextattribute.md), [NullableAttribute](./system.runtime.compilerservices.nullableattribute.md)
+Inheritance [Object](https://learn.microsoft.com/en-us/dotnet/api/system.object) → [CssClasses](bookgen.api.v1.cssclasses)<br>
+Attributes [NullableContextAttribute](system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](system.runtime.compilerservices.nullableattribute)
 
 ## Properties
 
